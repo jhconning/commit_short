@@ -216,7 +216,14 @@ the build is verified, never delete notes or checked items.
       question as the period-0 disbursement c₀−y₀.
       ⚠ Figure numbering: paper now prints 4 figures; artwork file
       JEE_Fig5.pdf prints as "Figure 4" — rename/renumber files at
-      submission prep. Abstract/intro direction claims unchanged (still
+      submission prep.
+      → RESOLVED (Jonathan, 2026-07-13): short paper now has its OWN
+      figure set `short_submission/figures/Fig1–Fig4.pdf` (copies of
+      ../figures/JEE_Fig{1,2,3,5}.pdf; filenames match printed numbers;
+      tex paths updated; zero references to shared JEE_Fig files remain).
+      Shared ../figures/ untouched so the long draft still builds. NOTE:
+      if the figure code ever regenerates ../figures/, re-copy here (the
+      copies do not auto-update). Abstract/intro direction claims unchanged (still
       true). Prop 2 stays numbered (conclusion's proofs pointer covers it).
 - [x] Prop `secondbest` absorbed into prose ("Two welfare facts are
       immediate…"); Remark `compensated` absorbed into one text passage +
@@ -235,6 +242,13 @@ the build is verified, never delete notes or checked items.
       + welfare ranking deferred to basuconning2021. No B1-dependent claims.
 
 ### §6 Discussion — drafted 2026-07-13
+- [x] Retitled (Jonathan, 2026-07-13): "Discussion: predatory lending and
+      consumer protection" → **"Discussion: consumer protection"**
+      (set sentence-case to match all other headings — Jonathan wrote
+      "Consumer Protection"; flag if he wants title case).
+- [x] Conclusion's provenance sentence upgraded per Jonathan: proofs are
+      "stated there in forms that generalize beyond CRRA" (semicolon list
+      since the first item now carries an internal comma).
 - [x] §7.1 compressed ~⅓; Table 3 folded into the "marginal increase in κ"
       sentence; "being farmed" callback, 0.2-vs-113.6 magnitudes, lobbying
       reversal, nonprofit-governance closer all kept.
