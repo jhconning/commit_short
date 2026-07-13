@@ -234,6 +234,30 @@ the build is verified, never delete notes or checked items.
 ### §7 Conclusion — drafted 2026-07-13
 - [x] Lifted verbatim (rope bookend).
 
+### Terminology: "full commitment" vs "full smoothing" (Jonathan, 2026-07-13)
+- [x] Rule adopted: **"full commitment" = the regime/benchmark assumption**
+      (survives in: "the full-commitment benchmark" §2.4 title, "under
+      full commitment", "its full-commitment level", Table-2 row labels —
+      which match Fig 5's bar-chart artwork); **"full smoothing" = the
+      allocation/contract** (C₀F's established name — Prop 1(a) already
+      used it). ~14 conversions: §3.1 title + 2 body uses + Fig 1 caption;
+      §3.3 title → "When does commitment to full smoothing survive?";
+      §3.3 opener + Prop 1(c) + economics ¶; Fig 2 + Fig 3 captions;
+      §2.3 superscript gloss; §6 "restores full smoothing"; κ̄ lead-in
+      "perfect smoothing" → "full smoothing" (standardized on "full", not
+      "perfect", to match the established contract name — flag if Jonathan
+      prefers "perfect"). §4 reframed per Jonathan's sophisticates point:
+      opener now "dilute the smoothing it delivers"; "still commitment
+      contracts…strategically weakened" → "commitment contracts in the
+      fullest sense---written to be honored, and honored in equilibrium.
+      What is sacrificed is not commitment but smoothing"; §4.1 title →
+      "The geometry of diluted smoothing". Left deliberately: conclusion's
+      "why commitment is scarce" (umbrella register). ABSTRACT resolved
+      (Jonathan, 2026-07-13): "monopoly sustains full smoothing where
+      competition cannot" — standardization on "full smoothing" confirmed
+      ("perfect smoothing" nowhere in the paper; abstract stays 124
+      words).
+
 ## Verification log
 - [x] Full build clean: **0 errors / 0 undefined refs / 0 overfull**
       (pdflatex → biber → pdflatex ×2, MiKTeX, 2026-07-13).
