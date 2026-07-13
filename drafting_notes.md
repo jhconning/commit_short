@@ -199,7 +199,25 @@ the build is verified, never delete notes or checked items.
       once for the contract and once for the cost. Pairs with the κ→0
       collapse as the opposite limit; segues into §3.3.
 
-### §4 Sophisticated consumers (Fig 4, Prop 2) — drafted 2026-07-13
+### §4 Sophisticated consumers (Prop 2; Fig 4 CUT) — drafted 2026-07-13
+- [x] Bigger-loan result DEMOTED, Figure 4 cut (Jonathan, 2026-07-13,
+      overriding the original handoff's keep-Fig-4 instruction — his
+      reasoning: direction robust but size ≈1% at running κ; result exists
+      to set up the naive contrast, not to carry the paper).
+      Changes: §4.2 retitled "From tilts to loan sizes" (no "paradox"
+      branding); magnitude-honest lead BEFORE Prop 2 (176.4→178.1 at κ=8;
+      →190.0 only at κ=0; "the direction still matters, because the naive
+      consumer's loan will move the opposite way---and by far more");
+      Fig 4's two-step mechanism folded into §4.1 prose (76.6→89.2 cost
+      jump kept, s-notation dropped); mechanism ¶ now "follows from the
+      geometry of §4.1 in one step"; ρ-flip discussion compressed;
+      sign-not-size / regulator-misreading / draining-the-future /
+      rolled-over-debt passages all kept. "Initial loan" defined at the
+      question as the period-0 disbursement c₀−y₀.
+      ⚠ Figure numbering: paper now prints 4 figures; artwork file
+      JEE_Fig5.pdf prints as "Figure 4" — rename/renumber files at
+      submission prep. Abstract/intro direction claims unchanged (still
+      true). Prop 2 stays numbered (conclusion's proofs pointer covers it).
 - [x] Prop `secondbest` absorbed into prose ("Two welfare facts are
       immediate…"); Remark `compensated` absorbed into one text passage +
       CARA footnote (companion-work mention #2); §5.3 interpretation folded

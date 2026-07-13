@@ -676,16 +676,15 @@ future utility the bank must deliver: the binding participation constraint
 becomes $u(c_1)+u(c_2)=V$, with
 $V\equiv\bigl(U_0^A-u(c_0)\bigr)/\beta$---a Zero-self indifference curve in
 the plane. Profit maximization picks the cheapest point on that curve inside
-the safe region, which is where the curve meets the boundary.
-Figure~\ref{fig:decomposition} draws the move (for the transparent limiting
-case $\kappa=0$, where the boundary is simply the One-self's ray and closed
-forms exist; see the online appendix): hold $c_0$ at its full-commitment
-level and follow the first gray arrow. Renegotiation-proofness forces the
-continuation contract off the $45^\circ$ tangency at $F^m$ and along the
-indifference curve to the boundary at $C'$. Tangency is exactly the cheapest
-way to deliver utility, so this slide is an outward march across iso-cost
-lines: the cost of delivering the Zero-self's future utility rises from
-$s^{mF}=76.6$ to $s'=89.2$. The \emph{price of future utility}---the
+the safe region, which is where the curve meets the boundary. Hold $c_0$ at
+its full-commitment level: renegotiation-proofness then forces the
+continuation contract off its $45^\circ$ tangency and along the Zero-self's
+indifference curve to the boundary, and because tangency is exactly the
+cheapest way to deliver utility, the slide is an outward march across
+iso-cost lines---in the transparent limiting case $\kappa=0$, where the
+boundary is simply the One-self's ray and closed forms exist (online
+appendix), the cost of delivering the Zero-self's future utility rises from
+$76.6$ to $89.2$. The \emph{price of future utility}---the
 resources the bank must give up to raise continuation utility
 $u(c_1)+u(c_2)$ by one unit---jumps once the contract must sit on the
 boundary, and keeps rising as each additional future dollar must be split
@@ -718,31 +717,20 @@ $(45.4,\,45.4)$. The harm lands on the \emph{timing} of consumption, not its
 level---a distinction to keep in mind when the patterns below are read as
 evidence of consumer harm.
 
-\begin{figure}[!tb]
-\centering
-\includegraphics[width=0.67\textwidth]{../figures/JEE_Fig4.pdf}
-\caption{\textbf{Why the sophisticated consumer gets a bigger loan.} Drawn for
-the transparent limiting case $\kappa=0$, where the no-renegotiation boundary
-is the One-self's ray (green); the argument is identical for any
-$\kappa<\bar{\kappa}^m$. Step 1: hold $c_0$ at its full-commitment level. The
-continuation contract must leave the Zero-self's indifference curve's tangency
-point $F^m$ and slide to the boundary at $C'$, raising the cost of delivering
-her future utility from $s^{mF}=76.6$ to $s'=89.2$ (the outward shift from the
-black to the orange iso-cost line). Step 2: the bank
-responds to the higher price of future utility by buying less of it,
-raising $c_0$ and settling at $C^m$ on a lower indifference curve. Equilibrium
-($\kappa=0$): $C_0^{mP}=(190.0,\,61.3,\,13.3)$ versus
-$C_0^{mF}=(176.4,\,38.3,\,38.3)$.}
-\label{fig:decomposition}
-\end{figure}
-
-\subsection{From tilts to loan sizes: the bigger-loan paradox}
+\subsection{From tilts to loan sizes}
 \label{sec:loans}
 
 The geometry settled what the continuation contract looks like. Now ask the
 question a loan officer or a regulator would ask first: what happens to the
 \emph{initial loan}---the period-0 disbursement $c_0-y_0$ that the contract
-pays out (or, when negative, collects) up front?
+pays out (or, when negative, collects) up front? The answer under monopoly
+has an unambiguous direction and, at moderate enforcement, a modest size. At
+our running $\kappa=8$ the initial loan barely moves ($c_0$:
+$176.4\to178.1$; Table~\ref{tab:contracts}); only as enforcement weakens
+does the effect swell (at $\kappa=0$, $c_0$: $176.4\to190.0$, while
+period-2 consumption collapses from $38.3$ to $13.3$). The direction still
+matters, because the naive consumer's loan in Section~\ref{sec:naive} will
+move the opposite way---and by far more.
 
 \begin{proposition}[Initial loans for sophisticated consumers]
 \label{prop:loans}
@@ -753,32 +741,25 @@ than under full commitment.
 $\kappa=0$, $c_0^{P}\gtrless c_0^{F}$ as $\rho\lessgtr1$.
 \end{proposition}
 
-Part (a) is the bigger-loan paradox, and Figure~\ref{fig:decomposition}'s
-second gray arrow shows the mechanism. The renegotiation threat raises the
-price of future utility, and facing a higher price the profit-maximizing
-bank buys less of it: the consumer gets more consumption now---a bigger
-loan---in exchange for a cheaper, smaller, more lopsided future, landing at
-$C^m$ on a lower indifference curve. Because the monopolist holds the
+Part (a) follows from the geometry of Section~\ref{sec:geometry} in one
+step. The renegotiation threat raises the price of future utility, and
+facing a higher price the profit-maximizing bank buys less of it: the
+consumer gets more consumption now---a bigger loan---in exchange for a
+cheaper, smaller, more lopsided future. Because the monopolist holds the
 consumer to her autarky utility throughout, this is a \emph{compensated}
 price change---a pure substitution effect---which is why the direction is
 unambiguous.\footnote{The formal proof establishes that the marginal value
 of future consumption at the candidate contract falls short of the marginal
 value of period-0 consumption whenever $c_0\leq c_0^{mF}$, so the optimum
-must have $c_0^{mP}>c_0^{mF}$.} Under competition
-the consumer keeps the surplus, so the same distortion also makes her
-poorer---an income effect that pushes the other way---and with CRRA utility
-the tug-of-war is resolved by the intertemporal elasticity of substitution
-$1/\rho$: for $\rho<1$ substitution wins and the competitive consumer, too,
-takes a bigger loan ($c_0^{P}-c_0^{F}=+6.3$ at our $\rho=0.6$), while for
-$\rho>1$ the income effect can flip the sign ($-1.7$ at
-$\rho=1.5$).\footnote{Both loan-size results are CRRA facts: under CARA
+must have $c_0^{mP}>c_0^{mF}$.} Under competition an income effect pushes
+the other way (the consumer keeps the surplus, and the distortion makes her
+poorer); with CRRA utility the intertemporal elasticity of substitution
+$1/\rho$ decides: at our $\rho=0.6$ the competitive loan also grows
+($+6.3$), at $\rho=1.5$ it shrinks
+($-1.7$).\footnote{Both loan-size results are CRRA facts: under CARA
 utility, where wealth effects are absent, neither survives in this form.}
 
-In the $\kappa=0$ limit the monopoly effect is large: the loan rises from
-$76.4$ to $90.0$ ($c_0$: $176.4\to190.0$) while period-2 consumption
-collapses from $38.3$ to $13.3$. At our running $\kappa=8$ the same forces
-operate more gently ($c_0$: $176.4\to178.1$; see
-Table~\ref{tab:contracts}). The sign, not the size, is the lesson: \emph{a
+The sign, not the size, is the lesson: \emph{a
 binding no-renegotiation constraint makes the monopolist push consumption
 toward the present}. A regulator who observed this bank ``loading up'' a
 present-biased customer with extra debt might read exploitation; in fact the
