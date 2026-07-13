@@ -59,6 +59,25 @@ the build is verified, never delete notes or checked items.
       Renegotiation Concerns").
 - [ ] Anonymized variant of title footnote for submission (URL + thanks
       reveal authors) — needed only if JEE requires blinding.
+- [x] basuconning2021 de-emphasized (Jonathan, 2026-07-13): "distills"
+      sentence REMOVED from the title footnote (front page now mentions
+      only the online appendix + interactive site). All mid-paper cites
+      removed too (§4.2 proof fn now uncited proof-sketch; §5 ρ>1 fn
+      uncited; §5 closing welfare-deferral sentence cut). The WP is now
+      cited in exactly two permitted places: §6 policy discussion
+      (governance sentence) and a new conclusion sentence carrying the
+      proofs/welfare/governance provenance ("Readers who want the formal
+      proofs…"). Note: §3.3 + §4.2 "companion work" mentions are the
+      UNCITED spin-off (Paper #3) per firewall — unrelated, unchanged.
+- [x] "Companion work" promises REMOVED (Jonathan, 2026-07-13: "not
+      written yet, don't want to promise; include later when drafts are
+      substantial"). §3.3 CARA ¶ now ends at "…surplus left in the
+      contract." (the derivable translation-vs-scaling observation and
+      κ̄ᵐ=κ̄ stay). §4.2 CARA fn softened to "neither survives in this
+      form" — the universal claims (competitive smaller for every
+      risk-aversion parameter; monopoly exactly invariant) were pulled
+      because they lost their citation target; restore alongside the
+      spin-off cite when Paper #3 has a draft.
 
 ### §1 Introduction — drafted 2026-07-13
 - [x] Hook ¶ rebuilt demand-first (Jonathan, 2026-07-13): opens with
@@ -105,12 +124,80 @@ the build is verified, never delete notes or checked items.
       emphasis" → "Two features of this contract drive…", A5 fixed).
 - [ ] Check: ρ=1 knife-edge now has ONE home (the Why-CRRA fn) — verify no
       duplicate crept into the running-example ¶.
+- [x] Iso-cost reading-key added to §2.3 (Jonathan, 2026-07-13, for
+      undergrad readers): new ¶ after eq. (oneray) spelling out that bank
+      earnings live on iso-cost lines — same cost along a line, cheaper
+      toward origin, slope −1 ⇒ horizontal/vertical gaps are DOLLAR
+      amounts, lower line = higher profit dollar-for-dollar; zero-profit
+      line defined there; closes with the mantra "consumer's stakes move
+      along indifference curves and the bank's across iso-cost lines."
+      (Restores + expands the "lines of equal resource cost" gloss that an
+      earlier space trim had removed.) Reinforcement at first use: §3.1
+      lens now says "…and, lying on a lower iso-cost line, costs the bank
+      less than F does." Mantra says "in the diagrams that follow", NOT
+      "every diagram" — §5's naive case deliberately subverts it (bank
+      iso-profit curves coincide with One-self ICs there) and re-derives
+      its own reading. Build now 26pp clean (cap relaxed).
 
 ### §3 The threat of renegotiation (Figs 1–3, Prop 1) — drafted 2026-07-13
 - [x] Lifted from A3-polished source with light trims; "commitment
       threshold emerges in Fig 1" sentence merged into the Pκ→R sentence;
       CARA ¶ compressed (explicit CARA formula dropped — signs only,
       spin-off firewall); "little to feed on" + companion-work sentence kept.
+- [x] §3.2 intuition ¶ added (Jonathan, 2026-07-13): (i) constraint bites
+      only for κ<κ̄ — κ≥κ̄ means commitment comes free — with the
+      "arguably common" case grounded in the intro's rollover/refi
+      patterns; (ii) the PANDERING insight: the Zero-self cannot make
+      renegotiation impossible, only unprofitable, by tilting (c₁,c₂)
+      toward the One-self's preferred split; closes "Commitment is bought
+      with concessions to the very self it is meant to bind." — deliberate
+      structural echo of §4.1's "a concession paid to the future self";
+      "pander" has ONE home (§3.2). Fig-2 ¶'s "ever-larger concessions"
+      now reads as the geometric expression of the pandering point.
+- [x] Fig-2 boundary intuition rewritten mechanism-first (Jonathan,
+      2026-07-13): the green boundary explained as Fig 1's construction run
+      from ANY contract — each point has a renegotiation gain (horizontal
+      iso-cost gap to the tangency on the One-self's ray), zero on her ray,
+      growing with TILT (fatter lens) and, by homotheticity, with SCALE;
+      boundary = the level curve where the gap = κ. Landmarks (back-loaded
+      small contracts safe; κ/ϒ crossing; bend toward her ray; κ→0
+      collapse) kept, now as corollaries. Net ≈ +70 words; also pre-seeds
+      §3.3's radial-scaling proof of Prop 1. Build 26pp clean.
+- [x] Open-circle phrasing + ϒ interpretation (Jonathan, 2026-07-13).
+      "Open circle" → "drawn as an open circle" everywhere (avoids the
+      real-analysis reading); convention stated ONCE in Fig 1's caption
+      ("open circles mark geometric reference points rather than
+      contracts" — matches make_jee_figures.py: solid `color='k'` dots for
+      contracts, `facecolors='white'` for Pκ and the κ/ϒ crossing). ϒ
+      gets its interpretation after eq (kbar): pure number in (β,ρ) = cash
+      the selves' disagreement puts on the table per dollar of smoothed
+      consumption; ϒ·c bound; vanishes as β→1; κ̄=0.273×45.4=12.4 and
+      κ̄ᵐ from 38.3 made explicit. §3.2's first ϒ mention now points to
+      (\ref{eq:kbar}) with the κ/ϒ = "largest smoothed contract κ
+      protects" gloss. Build 27pp clean.
+- [x] ϒ derivation tied to Fig 1 (Jonathan, 2026-07-13): interpretation
+      block rewritten derivation-first — eq (kbar) read "term by term" as
+      Fig 1's construction: the 2 = iso-cost line through (c,c); the
+      bracket = buy-out cost of R per dollar of c (homogeneity ⇒ linear in
+      c); ϒ = their difference = the horizontal dashed-lines gap per
+      dollar. NEW derived numbers, all arithmetic of tracked values:
+      1.727 (= 2 − 0.273 = bracket) and 78.4 (= 1.727×45.4 = 64.4+14.0 =
+      R's iso-cost line) — verified by script. β→1 vanishing + the
+      0.273×45.4=12.4 / ×38.3=10.5 products kept. Completes the thread:
+      Fig 1 construction → §3.2 pointwise (level curve) → §3.3 in algebra
+      on the 45° ray.
+- [x] κ̄ lead-in reframed question-first (Jonathan, 2026-07-13): before eq
+      (kbar), state WHAT is being solved for — "the smallest renegotiation
+      cost that can sustain perfect smoothing," the κ at which the
+      equal-split contract just passes the no-renegotiation test ("at
+      equality" added to the algebraic instruction). Aligns with Prop
+      1(a)'s iff and the cut notation-table gloss ("minimum κ sustaining
+      C₀F").
+- [x] Threshold/capacity bridge sentence (Jonathan, 2026-07-13) closing
+      §3.2's Fig-2 ¶: as κ rises to κ̄ the open circle slides up the ray
+      onto F — crossing and threshold are the same equation ϒ·c=κ, solved
+      once for the contract and once for the cost. Pairs with the κ→0
+      collapse as the opposite limit; segues into §3.3.
 
 ### §4 Sophisticated consumers (Fig 4, Prop 2) — drafted 2026-07-13
 - [x] Prop `secondbest` absorbed into prose ("Two welfare facts are
@@ -133,6 +220,16 @@ the build is verified, never delete notes or checked items.
 - [x] §7.1 compressed ~⅓; Table 3 folded into the "marginal increase in κ"
       sentence; "being farmed" callback, 0.2-vs-113.6 magnitudes, lobbying
       reversal, nonprofit-governance closer all kept.
+- [x] Endogenous-consumer-protection passage added (Jonathan, 2026-07-13):
+      after the basuconning2021 governance sentence, ~3 sentences on
+      pre-regulation credit unions / mutual savings banks / building
+      societies as commitments-not-to-exploit (\citep{hansmann1980,
+      rasmusen1988}; behavioral link \citep{bubb2013} — all three keys
+      pre-existing in ../references.bib). Explicitly hedged ("Though
+      nothing in this paper models ownership explicitly"). Matching
+      one-clause tease added to the intro's four-results closer ("an older
+      institutional puzzle … acquires a natural reading"). "from
+      within/without" phrasing has its single home here in §6.
 
 ### §7 Conclusion — drafted 2026-07-13
 - [x] Lifted verbatim (rope bookend).
@@ -164,6 +261,11 @@ the build is verified, never delete notes or checked items.
       trims → current build **25pp** clean (≈10 lines of references on
       p. 25). Decision pending: accept 25 (JEE has no limit) vs shave
       figure widths another notch vs Jonathan picks prose to cut.
+- [x] RESOLVED (Jonathan, 2026-07-13): **25pp accepted; the <25pp cap is
+      relaxed** — "let's not worry too much if we exceed 25 as we add
+      ideas; we can compress more later." Stop making compensating trims
+      for content additions; a compression pass can run before submission.
+      Build remains 25pp clean after the endogenous-protection passage.
 - ⚠ Discovery (2026-07-13, this machine): `make_jee_figures.py::report()`
       hard-crashes in the `ecopy` env (delay-load DLL error 0xC06D007F,
       likely matplotlib PDF backend) — imports and fsolve fine, crash inside

@@ -58,12 +58,11 @@
 
 \title{The Geometry of Commitment: \\ Present Bias, Predation, and Renegotiation in Diagrams}
 \author{Karna Basu and Jonathan Conning\thanks{Department of Economics, Hunter
-College and The Graduate Center, City University of New York. This paper
-distills the graphical apparatus of \citet{basuconning2021}, which contains
-formal proofs of all propositions stated here. An online appendix collects the
-CRRA closed forms behind every figure; each figure is generated from a short,
-documented Python module, and interactive versions with parameter sliders are
-available at \url{https://jhconning.github.io/commitments}.}}
+College and The Graduate Center, City University of New York. An online
+appendix collects the CRRA closed forms behind every figure; each figure is
+generated from a short, documented Python module, and interactive versions
+with parameter sliders are available at
+\url{https://jhconning.github.io/commitments}.}}
 \date{}
 
 \doublespacing
@@ -193,7 +192,10 @@ fully expects to rewrite. Fourth, under competition for naive consumers,
 renegotiation---and its cost $\kappa$---can occur on the equilibrium path
 unless contracts are exclusive. A final section returns to the policy
 questions above: loan size turns out to be a poor guide to who is being
-harmed, and weak protection can leave naive borrowers worse off than none.
+harmed, weak protection can leave naive borrowers worse off than none, and
+an older institutional puzzle---why credit unions, mutuals, and other
+nonprofit lenders once loomed so large in consumer finance---acquires a
+natural reading.
 
 \section{The model}
 \label{sec:model}
@@ -307,8 +309,19 @@ c_2=\beta^{\frac{1}{\rho}}c_1,
 \label{eq:oneray}
 \end{equation}
 along which her indifference curves are tangent to \emph{iso-cost lines}
-$c_1+c_2=\text{const}$ (the one where a competitive bank breaks even is its
-\emph{zero-profit line}). Raising
+$c_1+c_2=\text{const}$.
+
+Iso-cost lines are how the \emph{bank's} earnings appear in the diagram, so
+we spell out how to read them. Under the normalization, delivering a
+continuation contract $(c_1,c_2)$ costs the bank $c_1+c_2$: all points on
+one iso-cost line cost the same, lines closer to the origin cost less, and
+because every iso-cost line has slope $-1$, the horizontal (or vertical) gap
+between two lines measures the cost difference \emph{in dollars}. Whatever
+the bank does not pay out it keeps, so moving a continuation contract onto a
+lower iso-cost line raises bank profit dollar for dollar; the line on which
+a competitive bank exactly breaks even is its \emph{zero-profit line}. In
+the diagrams that follow, the consumer's stakes move along indifference
+curves and the bank's across iso-cost lines. Raising
 $c_0$ simply shifts curves in this plane inward, so the initial loan can be
 analyzed as an afterthought---and the model's most counterintuitive
 predictions concern exactly that margin.\footnote{Why CRRA? The workhorse
@@ -390,8 +403,9 @@ two indifference curves: the Zero-self's (blue; slope $-1$ at $F$, tangent
 there to the bank's iso-cost line) and the One-self's (red; strictly
 steeper, slope $-1/\beta=-2.5$ at $F$). The red curve cuts the
 blue one from above, and the wedge between them is a lens of mutual gains
-from trade---every point inside it gives the One-self more utility \emph{and}
-costs the bank less than $F$ does. The full-commitment contract is, from the
+from trade---every point inside it gives the One-self more utility
+\emph{and}, lying on a lower iso-cost line, costs the bank less than $F$
+does. The full-commitment contract is, from the
 perspective of period 1, mis-positioned: tangent for the wrong preferences,
 it maximizes the temptation to renegotiate.
 
@@ -406,8 +420,10 @@ a lens of gains from renegotiation. Any renegotiation lands on the One-self's
 tangency ray $c_2=\beta^{1/\rho}c_1$, between $R$ (a period-1 monopolist bank
 holds the One-self at her status-quo utility and captures all gains) and $P$
 (costless period-1 competition gives all gains to the consumer). With
-renegotiation cost $\kappa>0$, period-1 competition delivers the open circle
-$P_\kappa$, the One-self's division of $c_1^F+c_2^F-\kappa$. The horizontal
+renegotiation cost $\kappa>0$, period-1 competition delivers $P_\kappa$, the
+One-self's division of $c_1^F+c_2^F-\kappa$, drawn as an open circle (here
+and in Figure~\ref{fig:noreneg}, open circles mark geometric reference
+points rather than contracts). The horizontal
 gap between the two dashed iso-cost lines is $\bar{\kappa}$, the largest cash
 gain a bank could extract from renegotiating $F$. Drawn exactly for
 $\beta=0.4$, $\rho=0.6$, $Y_0=(100,100,100)$, $\kappa=8$: $F=(45.4,45.4)$,
@@ -426,9 +442,9 @@ as well off as at $F$ while the bank pockets the entire cost saving. The
 opposite pole is $P$: with costless period-1 refinancing competition
 ($\kappa=0$), repricing continues until the One-self captures the entire
 surplus. With a positive renegotiation cost, competing banks must still
-recover $\kappa$, so period-1 competition delivers the open circle
-$P_\kappa$: the One-self's preferred division of $c_1^F+c_2^F-\kappa$, a
-point on the ray between $R$ and $P$. As $\kappa$
+recover $\kappa$, so period-1 competition delivers $P_\kappa$ (the open
+circle in Figure~\ref{fig:threat}): the One-self's preferred division of
+$c_1^F+c_2^F-\kappa$, a point on the ray between $R$ and $P$. As $\kappa$
 rises, $P_\kappa$ slides back toward $R$, arriving exactly when $\kappa$
 equals the maximal renegotiation gain $\bar{\kappa}$ defined below. Whatever the division of
 bargaining power, the Zero-self's carefully contracted smoothing is
@@ -462,6 +478,20 @@ renegotiation a bank could offer her after setting aside $\kappa$ of the
 contract's resources to cover the renegotiation cost; the constraint says the
 existing contract must already deliver that much.
 
+The constraint has bite only when $\kappa$ is small. For
+$\kappa\geq\bar{\kappa}$---the commitment threshold derived in the next
+subsection---even the full-smoothing contract satisfies (\ref{eq:noreneg})
+and commitment comes free, so the analysis below concerns the case in which
+transaction costs, reputation, and regulatory penalties sum to less than
+that: a case the introduction's rollover and refinancing patterns suggest is
+common. When the constraint binds, notice what the Zero-self's only
+instrument is. She cannot make renegotiation \emph{impossible}---some bank
+will always be willing to rewrite the terms---so she must make it
+\emph{unprofitable}: the contract has to pander to her future self, tilting
+the division of $(c_1,c_2)$ toward the split the One-self already prefers,
+until the gains from any further rewriting no longer cover $\kappa$.
+Commitment is bought with concessions to the very self it is meant to bind.
+
 \begin{figure}[!tb]
 \centering
 \includegraphics[width=0.67\textwidth]{../figures/JEE_Fig2.pdf}
@@ -469,7 +499,7 @@ existing contract must already deliver that much.
 contract.} The shaded region collects renegotiation-proof continuation
 contracts for $\kappa=8$; its upper boundary (green) is where
 (\ref{eq:noreneg}) binds, and it crosses the $45^\circ$ ray at
-$c_1=c_2=\kappa/\Upsilon$ (open circle). The full-commitment point $F$ lies
+$c_1=c_2=\kappa/\Upsilon$ (drawn as an open circle). The full-commitment point $F$ lies
 outside: it would be renegotiated. The competitive second-best contract is
 $C$, where the boundary crosses the bank's zero-profit line (black dashed).
 $C$ is just renegotiation-proof: the best renegotiation any bank could offer,
@@ -483,26 +513,47 @@ $F=(45.4,45.4)$, $C=(50.0,38.2)$, $R=(65.8,14.3)$, $\kappa/\Upsilon=29.3$.}
 \end{figure}
 
 Figure~\ref{fig:noreneg} maps condition (\ref{eq:noreneg}) into the
-$c_1$--$c_2$ plane. Any continuation contract inside the shaded region
-survives period 1 untouched; anything outside it---including $F$---will be
-renegotiated. Small contracts are safe even when heavily back-loaded (when
-little is left in the future, no renegotiation can save a bank enough to
-cover $\kappa$), while equal-split contracts survive only up to the point
-$c_1=c_2=\kappa/\Upsilon$ where the boundary crosses the $45^\circ$ ray (the
-open circle; $\Upsilon\approx0.273$ is a constant derived in the next
-subsection). Beyond the crossing the boundary bends toward the One-self's
-ray: ever-larger contracts require ever-larger concessions to period-1
-preferences to remain safe, and as $\kappa\to0$ the safe set collapses onto
-the One-self's ray itself---with free renegotiation, the only plans that
-survive are the ones the One-self would choose anyway.
+$c_1$--$c_2$ plane. Why the curved green boundary? Run
+Figure~\ref{fig:threat}'s construction from an arbitrary contract rather
+than from $F$. Through any point passes a One-self indifference curve;
+follow it to her ray, where it is tangent to an iso-cost line, and the
+horizontal gap between that line and the one through the original contract
+measures, in dollars, the most a renegotiation could free up. The gap is
+zero on the One-self's ray and grows in two directions: with the contract's
+\emph{tilt} away from her ray (more disagreement, a fatter lens) and,
+because CRRA preferences are homothetic, with its \emph{scale}. The green
+boundary is the level curve where that gap equals exactly $\kappa$: inside
+the shaded region contracts survive period 1 untouched;
+outside---$F$ included---they are renegotiated. The landmarks follow.
+Small contracts are safe even when heavily back-loaded, because too little
+is left in the future for any renegotiation to cover $\kappa$; equal-split
+contracts survive only up to $c_1=c_2=\kappa/\Upsilon$, marked by an open
+circle where the boundary crosses the $45^\circ$ ray
+($\Upsilon\approx0.273$, defined in (\ref{eq:kbar}) below, is the
+renegotiation gain per dollar of smoothed consumption, so $\kappa/\Upsilon$
+is the largest smoothed contract that $\kappa$ protects); and past the
+crossing the boundary bends
+toward the One-self's ray, ever-larger contracts requiring ever-larger
+concessions to period-1 preferences to remain safe. As $\kappa\to0$ the
+safe set collapses onto the One-self's ray itself: with free renegotiation,
+the only plans that survive are the ones the One-self would choose anyway.
+And at the opposite limit, as $\kappa$ rises to $\bar{\kappa}$, the open
+circle slides up the ray until it sits exactly on $F$: the crossing and the
+threshold of the next subsection are the same equation,
+$\Upsilon\cdot c=\kappa$, solved once for the contract and once for the
+cost.
 
 \subsection{When does full commitment survive?}
 \label{sec:thresholds}
 
 The full-commitment contracts of Section~\ref{sec:benchmark} are
-renegotiation-proof only if $\kappa$ is large enough. Setting
-$c_1^0=c_2^0=c_1^F$ in (\ref{eq:noreneg}) and solving for $\kappa$ gives a
-threshold exactly proportional to the contract's scale:
+renegotiation-proof only if $\kappa$ is large enough---but how large,
+exactly? What we are solving for is the \emph{smallest} renegotiation cost
+that can sustain perfect smoothing: the $\kappa$ at which an equal-split
+continuation contract just passes the no-renegotiation test, so that any
+smaller cost would see it rewritten. Setting $c_1^0=c_2^0=c_1^F$ in
+(\ref{eq:noreneg}) at equality and solving for $\kappa$ delivers this
+threshold, and it is exactly proportional to the contract's scale:
 \begin{equation}
 \bar{\kappa}= c_1^{F}\cdot\Upsilon,
 \qquad
@@ -512,7 +563,21 @@ threshold exactly proportional to the contract's scale:
 2-\left[\frac{1+\beta}{\left(1+\beta^{\frac{1}{\rho}}\right)^{\rho}}\right]^{\frac{1}{1-\rho}} .
 \label{eq:kbar}
 \end{equation}
-In the running example $\Upsilon=0.273$, so $\bar{\kappa}=12.4$ and
+Where does (\ref{eq:kbar}) come from? It is Figure~\ref{fig:threat}'s
+construction done in algebra, term by term. An equal-split contract $(c,c)$
+lies on the iso-cost line $c_1+c_2=2c$---the $2$ in (\ref{eq:kbar}). Its
+worst-case renegotiation $R$ delivers the One-self her status-quo utility
+$(1+\beta)u(c)$ at the cheapest point on her ray, and because CRRA utility
+is homogeneous that buy-out cost is again proportional to $c$: the
+bracketed term is the cost of $R$ per dollar of $c$ (at our parameters
+$1.727$; for $F$, $1.727\times45.4=78.4=64.4+14.0$, the dashed iso-cost
+line through $R$ in Figure~\ref{fig:threat}). $\Upsilon$ is their
+difference: the horizontal gap between the two dashed lines per dollar of
+smoothed consumption---a pure number, depending only on $\beta$ and $\rho$,
+that measures the cash the selves' disagreement puts on the table, and that
+vanishes as $\beta\to1$. In the running example $\Upsilon=0.273$: full
+smoothing at $c_1^F=45.4$ carries $\bar{\kappa}=0.273\times45.4=12.4$ of
+renegotiation temptation, and the monopolist's smaller $c_1^{mF}=38.3$ only
 $\bar{\kappa}^m=10.5$.
 
 \begin{proposition}[Commitment thresholds]
@@ -577,9 +642,7 @@ How much of this hangs on CRRA? Exactly the scaling. Under CARA
 constant whatever the contract's size, so $\bar{\kappa}^m=\bar{\kappa}$ and
 monopoly's advantage vanishes. The comparison clarifies rather than
 undermines---``little to feed on'' is a statement about scale, true whenever
-the gains from renegotiation grow with the surplus left in the contract;
-how the result fares under other preferences turns on how risk tolerance
-varies with consumption, a characterization we develop in companion work.
+the gains from renegotiation grow with the surplus left in the contract.
 
 \section{Second-best contracts for sophisticated consumers}
 \label{sec:sophisticated}
@@ -694,10 +757,10 @@ loan---in exchange for a cheaper, smaller, more lopsided future, landing at
 $C^m$ on a lower indifference curve. Because the monopolist holds the
 consumer to her autarky utility throughout, this is a \emph{compensated}
 price change---a pure substitution effect---which is why the direction is
-unambiguous.\footnote{The formal proof \citep{basuconning2021} establishes
-that the marginal value of future consumption at the candidate contract falls
-short of the marginal value of period-0 consumption whenever $c_0\leq
-c_0^{mF}$, so the optimum must have $c_0^{mP}>c_0^{mF}$.} Under competition
+unambiguous.\footnote{The formal proof establishes that the marginal value
+of future consumption at the candidate contract falls short of the marginal
+value of period-0 consumption whenever $c_0\leq c_0^{mF}$, so the optimum
+must have $c_0^{mP}>c_0^{mF}$.} Under competition
 the consumer keeps the surplus, so the same distortion also makes her
 poorer---an income effect that pushes the other way---and with CRRA utility
 the tug-of-war is resolved by the intertemporal elasticity of substitution
@@ -705,10 +768,7 @@ $1/\rho$: for $\rho<1$ substitution wins and the competitive consumer, too,
 takes a bigger loan ($c_0^{P}-c_0^{F}=+6.3$ at our $\rho=0.6$), while for
 $\rho>1$ the income effect can flip the sign ($-1.7$ at
 $\rho=1.5$).\footnote{Both loan-size results are CRRA facts: under CARA
-utility, where wealth effects are absent, the competitive second-best loan
-is \emph{smaller} than the full-commitment loan for every risk-aversion
-parameter and the monopoly loan is exactly \emph{invariant}. We take up
-these comparisons in companion work.}
+utility, where wealth effects are absent, neither survives in this form.}
 
 In the $\kappa=0$ limit the monopoly effect is large: the loan rises from
 $76.4$ to $90.0$ ($c_0$: $176.4\to190.0$) while period-2 consumption
@@ -780,9 +840,9 @@ ray, toward maximal imbalance. With $\rho<1$ the slide ends at a corner:
 promise the consumer \emph{nothing} in period 1 and a windfall in period
 2.\footnote{With $\rho>1$, $u(0)=-\infty$ rules out the corner and pushes
 $c_2\to\infty$ instead: same direction, no finite optimum. Contracts this
-extreme strain the assumption that the consumer remains credulous
-\citep{basuconning2021}; imposing a cap on contract terms tempers the
-magnitudes without changing the direction.}
+extreme strain the assumption that the consumer remains credulous; imposing
+a cap on contract terms tempers the magnitudes without changing the
+direction.}
 
 \begin{figure}[!tb]
 \centering
@@ -901,8 +961,7 @@ the back-loaded contracts of \citet{heidhues2010}.} With exclusivity, anticipate
 are instead competed back to the consumer through better initial terms: the
 equilibrium contract is back-loaded like the monopolist's and, for $\rho<1$,
 carries a smaller initial loan than full commitment ($131.7$ against $209.2$
-at our parameters). The welfare comparisons across these regimes are
-developed in \citet{basuconning2021}.
+at our parameters).
 
 \section{Discussion: predatory lending and consumer protection}
 \label{sec:policy}
@@ -955,7 +1014,18 @@ education, that converts naifs into sophisticates \citep{willis2008}.
 \citet{basuconning2021} push the enforcement logic further: banks may adopt
 costly nonprofit or hybrid ownership precisely to raise their own effective
 $\kappa$---and competition and non-exclusivity can unravel such
-arrangements.
+arrangements. Though nothing in this paper models ownership explicitly, the
+observation opens onto an older institutional history. Before modern
+consumer-protection regulation, finance for small savers and borrowers was
+to a striking degree organized as credit unions, mutual savings banks, and
+building societies---nonprofit and cooperative forms that the
+contract-failure theory of the nonprofit firm reads precisely as
+commitments not to exploit customers whom asymmetries leave vulnerable
+\citep{hansmann1980, rasmusen1988}, a connection recent work draws for
+behavioral consumers in particular \citep{bubb2013}. In this model's terms,
+such institutions supplied consumer protection \emph{endogenously}: a
+higher effective $\kappa$, adopted from within, where the state provided
+none from without.
 
 \section{Conclusion}
 \label{sec:conclusion}
@@ -969,7 +1039,10 @@ why sophisticated borrowers are handed bigger loans and naive borrowers
 smaller ones, and why competitive markets may write commitment contracts
 everyone expects to shred. The diagrams are exact, the closed forms are
 elementary, and the paradoxes are the kind that convert a model from something
-students memorize into something they argue about.
+students memorize into something they argue about. Readers who want the
+formal proofs behind the propositions, the welfare comparisons across the
+naive-competition regimes, and the full treatment of endogenous bank
+governance will find them in \citet{basuconning2021}.
 
 \singlespacing
 \printbibliography
